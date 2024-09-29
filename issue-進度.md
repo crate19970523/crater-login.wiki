@@ -1,0 +1,11 @@
+# issue-1
+新增 dockerfile
+
+# issue-2
+swagger 加入預設值
+
+# issue-3
+加入使用者新增與刪除功能
+
+# issue-4
+新增 google 的 SSO
