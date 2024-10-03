@@ -1,5 +1,6 @@
 # issue-1
 新增 dockerfile
+處理部署的設定錯誤
 
 # issue-2
 swagger 加入預設值
