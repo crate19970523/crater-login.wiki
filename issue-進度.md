@@ -10,3 +10,6 @@ swagger 加入預設值
 
 # issue-4
 新增 google 的 SSO
+
+# issue-5
+修正錯誤的 spring security 設定
