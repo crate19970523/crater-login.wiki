@@ -1,4 +1,4 @@
-# issue-1
+# ~issue-1~
 新增 dockerfile
 處理部署的設定錯誤
 
@@ -11,5 +11,8 @@ swagger 加入預設值
 # issue-4
 新增 google 的 SSO
 
-# issue-5
+# ~issue-5~
 修正錯誤的 spring security 設定
+
+# issue-6
+補 unit test
