@@ -14,5 +14,5 @@ swagger 加入預設值
 # ~issue-5~
 修正錯誤的 spring security 設定
 
-# issue-6
+# ~issue-6~
 補 unit test
